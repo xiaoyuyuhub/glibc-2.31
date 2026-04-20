@@ -536,6 +536,7 @@ extern int lcong48_r (unsigned short int __param[7],
 #endif	/* Use misc or X/Open.  */
 
 /* Allocate SIZE bytes of memory.  */
+/* malloc/malloc.c */
 extern void *malloc (size_t __size) __THROW __attribute_malloc__
      __attribute_alloc_size__ ((1)) __wur;
 /* Allocate NMEMB elements of SIZE bytes each, all initialized to 0.  */
